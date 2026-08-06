@@ -1,5 +1,5 @@
 (function () {
-  const PRODUCTION_APP_URL = "https://aqilizham.github.io/sistem-sukarelawan-2026/";
+  const PRODUCTION_APP_URL = new URL("./", window.location.href).href;
 
   function db() {
     return window.SukarelawanSupabase.getClient();
